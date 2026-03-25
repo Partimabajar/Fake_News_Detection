@@ -28,4 +28,8 @@ A Machine Learning + GUI based application to detect fake news.
    pip install -r requirements.txt
 
 2. Run:
-   python main.py
+   Fake_news_detection.py
+
+## Note
+Dataset not included due to size.
+Please download dataset before running.   
